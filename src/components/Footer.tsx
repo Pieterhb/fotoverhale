@@ -77,10 +77,10 @@ export default function Footer() {
   return (
     <footer className="border-t border-panel-border bg-charcoal/80 text-slate-muted mt-6 sm:mt-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           
           {/* Brand Info */}
-          <div className="md:col-span-2 space-y-4">
+          <div className="space-y-4">
             <div className="flex items-center space-x-3">
               <div className="w-9 h-9 rounded bg-pulp-crimson/90 border border-pulp-amber/30 flex items-center justify-center font-heading text-lg text-paper font-bold">
                 FV
@@ -128,7 +128,7 @@ export default function Footer() {
           </div>
 
           {/* Navigasie */}
-          <div>
+          <div className="md:justify-self-center">
             <h3 className="font-heading text-paper tracking-wide uppercase text-sm mb-3">
               Argief Navigasie
             </h3>
@@ -239,38 +239,39 @@ export default function Footer() {
 
         </div>
 
-        {/* Social Icons Strip (Volg Ons) & Bottom Info */}
-        <div className="border-t border-panel-border mt-10 pt-6 flex flex-col items-center justify-center gap-4 text-center text-xs text-slate-muted">
-          <div className="flex items-center justify-center gap-2.5 flex-wrap">
-            <span className="text-[11px] font-semibold text-pulp-amber uppercase tracking-wider mr-1">
-              Volg Ons:
-            </span>
+        {/* Social Icons Strip (Volg Ons) - centered above the divider line */}
+        <div className="mt-8 flex items-center justify-center gap-2.5 flex-wrap">
+          <span className="text-[11px] font-semibold text-pulp-amber uppercase tracking-wider mr-1">
+            Volg Ons:
+          </span>
 
-            {SOCIAL_LINKS.map((item) => {
-              const isClicked = clickedSocial === item.name;
-              return (
-                <a
-                  key={item.name}
-                  href={item.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => handleSocialClick(item.name)}
-                  className={`w-8 h-8 rounded-lg border flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm active:border-pulp-crimson active:bg-pulp-crimson active:text-white ${
-                    isClicked
-                      ? "bg-pulp-crimson border-pulp-crimson text-white scale-110"
-                      : `bg-panel border-panel-border text-slate-400 ${item.hoverClass}`
-                  }`}
-                  title={item.title}
-                  aria-label={item.name}
-                >
-                  <svg className={item.svgClass} fill="currentColor" viewBox="0 0 24 24">
-                    <path d={item.path} />
-                  </svg>
-                </a>
-              );
-            })}
-          </div>
+          {SOCIAL_LINKS.map((item) => {
+            const isClicked = clickedSocial === item.name;
+            return (
+              <a
+                key={item.name}
+                href={item.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => handleSocialClick(item.name)}
+                className={`w-8 h-8 rounded-lg border flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-sm active:border-pulp-crimson active:bg-pulp-crimson active:text-white ${
+                  isClicked
+                    ? "bg-pulp-crimson border-pulp-crimson text-white scale-110"
+                    : `bg-panel border-panel-border text-slate-400 ${item.hoverClass}`
+                }`}
+                title={item.title}
+                aria-label={item.name}
+              >
+                <svg className={item.svgClass} fill="currentColor" viewBox="0 0 24 24">
+                  <path d={item.path} />
+                </svg>
+              </a>
+            );
+          })}
+        </div>
 
+        {/* Bottom Info - centered below the divider line */}
+        <div className="border-t border-panel-border mt-6 pt-6 flex flex-col items-center justify-center text-center text-xs text-slate-muted">
           <div className="space-y-1.5 max-w-3xl">
             <p className="text-slate-muted/90">
               Ontwerp vir navorsing, erfenisbewaring en nostalgie.{" "}
