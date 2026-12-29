@@ -9,7 +9,6 @@
 /privaatheidsbeleid/  /privaatheidsbeleid    301
 /terme-en-voorwaardes/ /terme-en-voorwaardes 301
 /reeks/               /reeks                 301
-/reeks/:slug/         /reeks/:slug           301
 
 # 301 redirects for renamed cover images (SEO image standardization)
 /covers/aksie-en-liefde/242._Aksie_en_Liefde_-_Geen_titel.jpg /covers/aksie-en-liefde/aksie_en_liefde_242_ek_gee_jou_my_hand_buurman_en_skuldige_gewete_afrikaans.jpg 301
@@ -440,3 +439,6 @@
 /covers/zarba/40._Zarba_-_Die_donker_woud_.jpg /covers/zarba/zarba_40_die_donker_woud_afrikaans.jpg 301
 /covers/zelna-dia/20._Zelna_Dia_-_XH_186.jpg /covers/zelna-dia/zelna_dia_20_xh_186_engels.jpg 301
 /covers/zelna-dia/4._Zelna_Dia_-_House_of_terror.jpg /covers/zelna-dia/zelna_dia_4_house_of_terror_engels.jpg 301
+
+# Dynamic redirects (must be placed AFTER all static redirects per Cloudflare Pages limit of 100 dynamic rules)
+/reeks/:slug/         /reeks/:slug           301
