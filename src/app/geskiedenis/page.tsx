@@ -126,7 +126,7 @@ export default function GeskiedenisPage() {
           </div>
 
           <p>
-            Die fotoverhaal-era het in die vroeë 1960’s momentum gekry. Een van die vroegste baanbrekers en reuse-suksesse was <strong>Mark Condor</strong>. Mark Condor was Suid-Afrika se eie geheime agent – ’n plaaslike James Bond: aantreklik, onverskrokke, en altyd slaggereed om internasionale misdaadsindikate, sluipmoordenaars en eksotiese spioene vas te vat.
+            Die fotoverhaal-era het in die vroeë 1960’s momentum gekry. Een van die vroegste baanbrekers en reuse-suksesse was <strong>Mark Condor</strong>. Mark Condor was Suid-Afrika se eie geheime agent - ’n plaaslike James Bond: aantreklik, onverskrokke, en altyd slaggereed om internasionale misdaadsindikate, sluipmoordenaars en eksotiese spioene vas te vat.
           </p>
           <p>
             Die beproefde formule van vinnige pistoolaksie, eksotiese vroue, motors van die era en dramatiese vuisgevegte het ’n ongekende lesersmark ontsluit. Mark Condor het die fondament gelê vir tientalle ander reekse wat vinnig die mark sou oorstroom.
@@ -199,10 +199,10 @@ export default function GeskiedenisPage() {
           </div>
 
           <p>
-            In die dae van die Bosoorlog het die werklikheid van die grensfeitlik elke gesin in Suid-Afrika geraak. Byna elke familie het ’n seun, broer of man gehad wat iewers op die grens of in die Weermag diens gedoen het. Dit was die era waarin flieks soos <em>Kaptein Caprivi</em> en <em>Boetie gaan Border toe</em> die inryteaters stampvol gepak het.
+            In die dae van die Bosoorlog het die werklikheid van die grens feitlik elke gesin in Suid-Afrika geraak. Byna elke familie het ’n seun, broer of man gehad wat iewers op die grens of in die Weermag diens gedoen het. Dit was die era waarin flieks soos <em>Kaptein Caprivi</em> en <em>Boetie gaan Border toe</em> die inryteaters stampvol gepak het.
           </p>
           <p>
-            In hierdie tydvak het <strong>Grensvegter</strong> die lig gesien. <strong>Rocco de Wet</strong> was die onstuitbare eenman-oorlogsmasjien wat die vyand diep in die bos gaan aanvat en uitgewis het. Later het <strong>Dan Pienaar</strong> die fakkel by hom oorgeneem – ’n slim skuif van die uitgewers om ’n vars dinamika te bring sonder om die karakter se geloofwaardigheid in te boet.
+            In hierdie tydvak het <strong>Grensvegter</strong> die lig gesien. <strong>Rocco de Wet</strong> was die onstuitbare eenman-oorlogsmasjien wat die vyand diep in die bos gaan aanvat en uitgewis het. Later het <strong>Dan Pienaar</strong> die fakkel by hom oorgeneem - ’n slim skuif van die uitgewers om ’n vars dinamika te bring sonder om die karakter se geloofwaardigheid in te boet.
           </p>
 
           <div className="not-prose pt-2">
@@ -230,10 +230,10 @@ export default function GeskiedenisPage() {
             Fotoverhale was nie net vir mans nie. Reekse soos <strong>Tessa</strong> het ’n nuwe era van vroulike aksieheldinne ingelui. As ’n beeldskone, blonde spioen en avonturier wat gereeld in swemklere of ’n bikini verskyn het, het sy gewys dat ’n vrou net so vaardig met die vuiste en die rewolwer kon wees. Die uitgewers het streng binne die Sensuurraad se riglyne gebly, maar Tessa het ’n vars bries in die mark gebring.
           </p>
           <p>
-            Aan die ander kant van die spektrum was <strong>Dr. Conrad Brand</strong> ("die dokter met die goue hart") en <strong>Saal 10 / Saal 10 Ongevalle</strong> – lewenswerklike, emosiebelaaide hospitaal- en verpleegster-dramas wat veral groot aanklank by vroulike lesers gevind het.
+            Aan die ander kant van die spektrum was <strong>Dr. Conrad Brand</strong> ("die dokter met die goue hart") en <strong>Saal 10 / Saal 10 Ongevalle</strong> - lewenswerklike, emosiebelaaide hospitaal- en verpleegster-dramas wat veral groot aanklank by vroulike lesers gevind het.
           </p>
           <p>
-            Vir oerwoud-aanhangers was daar <strong>Die Wit Tier</strong> in die denkbeeldige Afrika-koninkryk Takaranië – ’n Afrika-Tarzan wat met jagmes en spiere teen ivoorsmokkelaars en geheimsinnige diere geveg het, soortgelyk aan Lee Falk se <em>The Phantom</em>.
+            Vir oerwoud-aanhangers was daar <strong>Die Wit Tier</strong> in die denkbeeldige Afrika-koninkryk Takaranië - ’n Afrika-Tarzan wat met jagmes en spiere teen ivoorsmokkelaars en geheimsinnige diere geveg het, soortgelyk aan Lee Falk se <em>The Phantom</em>.
           </p>
         </section>
 

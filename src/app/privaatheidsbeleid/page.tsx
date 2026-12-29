@@ -123,7 +123,7 @@ export default function PrivaatheidsbeleidPage() {
             U Privaatheid is vir Ons Belangrik
           </h2>
           <p className="text-xs sm:text-sm text-slate-muted leading-relaxed font-serif">
-            Die <strong>Suid-Afrikaanse Fotoverhaal Argief</strong> (<code>fotoverhale.softcoverbooks.co.za</code>) funksioneer as ’n vrye digitale kultuurhistoriese museum en opvoedkundige navorsingsbron. Ons samel geen persoonlike data in sonder u uitdruklike wete en toestemming nie, en ons voldoen ten volle aan die beginsels van die <strong>Wet op die Beskerming van Persoonlike Inligting (POPIA — Wet 4 van 2013)</strong>.
+            Die <strong>Suid-Afrikaanse Fotoverhaal Argief</strong> (<code>fotoverhale.softcoverbooks.co.za</code>) funksioneer as ’n vrye digitale kultuurhistoriese museum en opvoedkundige navorsingsbron. Ons samel geen persoonlike data in sonder u uitdruklike wete en toestemming nie, en ons voldoen ten volle aan die beginsels van die <strong>Wet op die Beskerming van Persoonlike Inligting (POPIA - Wet 4 van 2013)</strong>.
           </p>
         </div>
 

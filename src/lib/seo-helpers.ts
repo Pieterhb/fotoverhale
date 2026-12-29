@@ -79,47 +79,40 @@ export function generateCleanDescription(series: SeriesSeoInfo): string {
 }
 
 /**
- * Provides rich contextual paragraphs for series pages, guaranteeing substantive
- * crawl value even for series with minimal or missing initial notes.
+ * Returns the series' original historical description and, where available,
+ * a concise bibliographic note derived strictly from this series' own data
+ * (avoiding repeated boilerplate paragraphs across pages).
  */
-export function getSeriesContextualParagraphs(series: SeriesSeoInfo): string[] {
+export function getSeriesContextualParagraphs(series: SeriesSeoInfo & {
+  aliases?: string[];
+  format?: string;
+  issues?: Array<{ number?: number; title?: string }>;
+}): string[] {
   const paragraphs: string[] = [];
   const rawDesc = (series.description || "").trim();
 
-  // If there's an existing custom description that isn't just a generic placeholder
-  const isGeneric = /^gewilde suid-afrikaanse fotoverhaal-reeks/i.test(rawDesc) && rawDesc.length < 100;
-  if (rawDesc.length > 0 && !isGeneric) {
-    // Split by newlines or use as paragraph
+  if (rawDesc.length > 0) {
     const customParts = rawDesc.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
     paragraphs.push(...customParts);
   }
 
-  // Genre-specific historical context
-  const genreContext: Record<string, string> = {
-    Westerns:
-      "Die Western-fotoverhaal was een van die mees geliefde genres in Suid-Afrikaanse pulp-fiksie tussen 1960 en 1985. Geïnspireer deur sowel die woeste goudvelde en laeveld van Suid-Afrika as die tradisionele Amerikaanse cowboy-legendes, het hierdie verhale lesers weekliks geboei met rewolweraksie, perdejagte en vuisgevegte tussen geregsdienaars en rowers.",
-    "Medies & Hospitaal":
-      "Hospitaal- en mediese fotoverhale het 'n reuse-aanhang gehad, veral onder lesers wat gehou het van intense emosionele verhoudings, dokter-verpleegster dinamika en lewensreddende operasiesale. Hierdie dramas het 'n realiteitsgevoel geskep danksy regte akteurs in outentieke Suid-Afrikaanse hospitaalomgewings.",
-    "Speurder & Spioen":
-      "Speurder- en geheime agent-fotoverhale het die opwinding van die internasionale spioenasie-era na Suid-Afrika gebring. Met vinnige sportmotors, slinkse misdaadsindikate, eksotiese lokasies en onverskrokke speurders het hierdie reekse 'n ongekende lesersmark verower.",
-    "Aksie & Avontuur":
-      "Aksie- en avontuurverhale het die goue era van plaaslike kyk-en-lees boekies gedefinieer. Elke episode is sorgvuldig beplan met regte akteurs, fotograwe, grimering en werklike liggings regoor Suid-Afrika, wat 'n unieke visuele tydkapsule van die 1960's tot 1980's vorm.",
-    "Liefde & Romanse":
-      "Liefdes- en romanse-fotoverhale het lesers bekoor met hartstogtelike intriges, familiegeheime en die mode van die era. Hierdie kyk-en-lees tydskrifte was bekostigbaar by plaaslike kafees en stasiewinkels beskikbaar en het 'n belangrike rol in populêre ontvlugtingslektuur gespeel.",
-  };
-
-  const genreNote = genreContext[series.genre || ""] ||
-    "Hierdie reeks vorm 'n outentieke onderdeel van die Suid-Afrikaanse kyk-en-lees erfenis wat tussen 1960 en 1985 deur miljoene lesers verslind is.";
-  paragraphs.push(genreNote);
-
-  // Archival and bibliographic provenance note
-  const pubText = series.publisher ? `uitgegee deur ${series.publisher}` : "uitgegee in Suid-Afrika";
-  const coversCount = series.total_covers || 1;
-  const coversText = coversCount === 1 ? "1 gekatalogiseerde voorblad" : `${coversCount} gekatalogiseerde voorblaaie`;
-
-  paragraphs.push(
-    `Hierdie rekord van "${series.title}" (${series.language || "Afrikaans"}, ${pubText}) is saamgestel as deel van die nasionale fotoverhaal-bewaringsprojek deur Pieter Haasbroek en Koos Papenfus. Die argief bevat tans ${coversText} vir hierdie reeks. Indien u oor addisionele uitgawes of seldsame voorblaaie van hierdie reeks beskik, nooi ons u uit om met die argief in verbinding te tree om die historiese rekord te help voltooi.`
-  );
+  // Build a unique bibliographic snapshot only from this series' actual records
+  const facts: string[] = [];
+  if (series.aliases && series.aliases.length > 0) {
+    facts.push(`Ook bekend as: ${series.aliases.join(", ")}.`);
+  }
+  const namedIssues = (series.issues || []).filter((iss) => {
+    const t = (iss.title || "").trim().toLowerCase();
+    return iss.number && t && t !== "geen titel" && t !== "no title";
+  });
+  if (namedIssues.length > 0) {
+    const sample = namedIssues.slice(0, 5).map((iss) => `#${iss.number} ("${iss.title!.trim()}")`).join(", ");
+    const suffix = namedIssues.length > 5 ? ` en ${namedIssues.length - 5} verdere getitelde uitgawes` : "";
+    facts.push(`Geregistreerde uitgawetitels sluit in: ${sample}${suffix}.`);
+  }
+  if (facts.length > 0) {
+    paragraphs.push(facts.join(" "));
+  }
 
   return paragraphs;
 }

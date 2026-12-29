@@ -24,7 +24,7 @@ import {
 export const metadata: Metadata = {
   title: "P.D. Haasbroek - Biografiese Profiel",
   description:
-    "Amptelike biografiese profiel van P.D. Haasbroek (Pieter Daniel Haasbroek) – Suid-Afrikaanse skrywer, uitgewer, digitale kunstenaar, toepassingontwikkelaar en bewaarder van Suid-Afrikaanse pulp-fiksie en fotoverhale.",
+    "Amptelike biografiese profiel van P.D. Haasbroek (Pieter Daniel Haasbroek) - Suid-Afrikaanse skrywer, uitgewer, digitale kunstenaar, toepassingontwikkelaar en bewaarder van Suid-Afrikaanse pulp-fiksie en fotoverhale.",
   keywords: [
     "P.D. Haasbroek",
     "Pieter Daniel Haasbroek",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "P.D. Haasbroek – Pieter Daniel Haasbroek | Biografiese Profiel",
+    title: "P.D. Haasbroek - Pieter Daniel Haasbroek | Biografiese Profiel",
     description:
       "Skrywer, uitgewer, digitale kunstenaar, toepassing-skepper en bewaarder van Suid-Afrikaanse pulp- en sagtebandfiksie vir meer as 30 jaar.",
     url: "https://fotoverhale.softcoverbooks.co.za/p-d-haasbroek",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "P.D. Haasbroek – Pieter Daniel Haasbroek",
+    title: "P.D. Haasbroek - Pieter Daniel Haasbroek",
     description:
       "Author, Publisher, Digital Artist, App Creator and South African Pulp-Fiction Preservationist.",
     images: ["https://fotoverhale.softcoverbooks.co.za/icon-512.png"],
@@ -84,7 +84,7 @@ const jsonLdProfile = {
   "@type": "ProfilePage",
   "@id": "https://fotoverhale.softcoverbooks.co.za/p-d-haasbroek/#profile",
   "url": "https://fotoverhale.softcoverbooks.co.za/p-d-haasbroek",
-  "name": "P.D. Haasbroek – Pieter Daniel Haasbroek",
+  "name": "P.D. Haasbroek - Pieter Daniel Haasbroek",
   "description":
     "Profile of P.D. Haasbroek (Pieter Daniel Haasbroek), a South African author, editor, publisher, digital artist, independent app creator and pulp-fiction preservationist.",
   "inLanguage": ["af", "en"],
@@ -316,7 +316,7 @@ export default function PdHaasbroekPage() {
           </div>
           <div className="font-heading text-lg text-paper font-bold uppercase">M.Sc. Agric. (2006)</div>
           <p className="text-xs text-slate-muted leading-relaxed font-serif">
-            Universiteit van die Vrystaat – Navorsing oor die donsige skimmel waarskuwingsmodel vir die Wes-Kaap.
+            Universiteit van die Vrystaat - Navorsing oor die donsige skimmel waarskuwingsmodel vir die Wes-Kaap.
           </p>
         </div>
       </section>

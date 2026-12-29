@@ -243,7 +243,7 @@ export default function ArchiveExplorer({ initialSeries }: ArchiveExplorerProps)
             )}
           </div>
 
-          {/* Sort Dropdown — centered on mobile, right-aligned on desktop */}
+          {/* Sort Dropdown - centered on mobile, right-aligned on desktop */}
           <div className="flex items-center justify-center md:justify-start bg-graphite/70 border border-panel-border rounded-lg px-3 py-2 text-xs text-slate-muted w-full md:w-auto">
             <span className="mr-2 text-slate-muted">Sorteer:</span>
             <select

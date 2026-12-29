@@ -49,7 +49,7 @@ export async function generateMetadata({
   const cleanSlug = series.id.trim().toLowerCase();
 
   return {
-    title: `${series.title} – ${series.genre} Fotoverhaal (${series.language})`,
+    title: `${series.title} - ${series.genre} Fotoverhaal (${series.language})`,
     description: cleanDescription,
     keywords: [
       series.title,
@@ -76,7 +76,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
-      title: `${series.title} – Voorblaaie & Argief | Fotoverhaal Argief`,
+      title: `${series.title} - Voorblaaie & Argief | Fotoverhaal Argief`,
       description: cleanDescription,
       url: `https://fotoverhale.softcoverbooks.co.za/reeks/${cleanSlug}`,
       type: "website",
@@ -91,7 +91,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${series.title} (${series.language}) – Voorblaaie`,
+      title: `${series.title} (${series.language}) - Voorblaaie`,
       description: cleanDescription,
       images: [fullImageUrl],
     },

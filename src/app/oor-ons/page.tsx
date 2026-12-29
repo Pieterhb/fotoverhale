@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Oor Ons & Erkenning – Suid-Afrikaanse Fotoverhaal Argief",
+    title: "Oor Ons & Erkenning - Suid-Afrikaanse Fotoverhaal Argief",
     description:
       "Die bewaringsgeskiedenis en erkenning aan Pieter Haasbroek, Koos Papenfus, Sven Barsby en Carol Hardijzer vir 30+ jaar se fotoverhaal-erfenisbewaring.",
     url: "https://fotoverhale.softcoverbooks.co.za/oor-ons",
@@ -97,7 +97,7 @@ export default function OorOnsPage() {
         </h2>
         <div className="text-sm sm:text-base text-slate-muted/95 leading-relaxed font-serif space-y-3">
           <p>
-            Byna drie dekades gelede het <strong>mnr. Pieter Haasbroek</strong> die webwerf <code>softcoverbooks.co.za</code> (ook bekend as <em>Skatkisboeke – Treasure Chest Books</em>) op die been gebring. Die doelwit was eenvoudig maar deurslaggewend: <strong>om die herinneringe en kleurvolle voorblaaie van Suid-Afrikaanse sagtebande en fotoverhale te red van vergetelheid.</strong>
+            Byna drie dekades gelede het <strong>mnr. Pieter Haasbroek</strong> die webwerf <code>softcoverbooks.co.za</code> (ook bekend as <em>Skatkisboeke - Treasure Chest Books</em>) op die been gebring. Die doelwit was eenvoudig maar deurslaggewend: <strong>om die herinneringe en kleurvolle voorblaaie van Suid-Afrikaanse sagtebande en fotoverhale te red van vergetelheid.</strong>
           </p>
           <p>
             In daardie vroeë jare van die internet was daar byna geen inligting of beeldmateriaal van ou Afrikaanse en plaaslike pulplektuur beskikbaar nie. Boeke het in stowwerige bokse op solders gelê en stadigaan vergaan. Danksy onvermoeide skandering, katalogisering en die samewerking van passievolle versamelaars, het <em>softcoverbooks.co.za</em> uitgegroei tot die gesaghebbende verwysingsbron vir Africana-pulpboeke.

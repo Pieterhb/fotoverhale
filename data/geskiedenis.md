@@ -7,7 +7,7 @@
 
 In die 1960's, 1970's en vroeë 1980's het 'n unieke literêre en visuele medium miljoene Suid-Afrikaners vasgenael gehou: die **fotoverhaal** (ook liefdevol bekend as 'n *kyk-en-lees* boekie). Anders as oorsese strokiesprente (comics) wat geteken is, het Suid-Afrikaanse fotoverhale gebruik gemaak van regte akteurs, fotograwe, grimering en werklike liggings in Johannesburg, Durban, Kaapstad en die Transvaalse bosveld.
 
-Hierdie sakgrootte boekies – gedruk op goedkoop koerantpapier met glansende, helderkleurige voorblaaie – is weekliks by kafees, spoorwegstasies en algemene handelaars vir 'n paar sent verkoop. Vir geslagte Suid-Afrikaners was dit die primêre bron van bekostigbare ontvlugting en spanning.
+Hierdie sakgrootte boekies - gedruk op goedkoop koerantpapier met glansende, helderkleurige voorblaaie - is weekliks by kafees, spoorwegstasies en algemene handelaars vir 'n paar sent verkoop. Vir geslagte Suid-Afrikaners was dit die primêre bron van bekostigbare ontvlugting en spanning.
 
 ---
 
@@ -26,7 +26,7 @@ Kort op die hakke van Mark Condor het die "cowboy"-genre Suid-Afrika stormerhand
 ### Ruiter in Swart
 Die **Ruiter in Swart** het een van die langslopendste en gewildste reekse in die geskiedenis van die medium geword:
 - **Die Karakter**: Ben (later geïdentifiseer as Ben Brandt), 'n lid van die ou Transvaalse Polisiemag (ZARP) en 'n persoonlike vriend van president Paul Kruger.
-- **Voorkoms**: Van kop tot tone in swart geklee, met twee rewolwers aan sy sye gerig vir die kenmerkende "crossdraw" – die teken van 'n ware snelskut.
+- **Voorkoms**: Van kop tot tone in swart geklee, met twee rewolwers aan sy sye gerig vir die kenmerkende "crossdraw" - die teken van 'n ware snelskut.
 - **Metgeselle**: Sy getroue swart perd Satan (alhoewel hy op sekere voorblaaie op 'n donkerbruin perd verskyn het) en in latere uitgawes sy wolfhond.
 - **Die Akteur**: Die rol is vir jare lank vertolk deur **Danie van Rensburg**, wat onder die verhoognaam **Vonk de Ridder** ook in bekende Afrikaanse rolprente soos *Voor Sononder* opgetree het.
 
@@ -52,7 +52,7 @@ In hierdie konteks het **Grensvegter** verskyn en onmiddellik 'n kultus-verskyns
 Vir aanhangers van oerwoud-avonture was daar *Die Wit Tier*. Geleë in die denkbeeldige Afrika-koninkryk Takaranië, was hierdie gespierde held 'n mengsel van Tarzan en Lee Falk se *The Phantom* (Die Skim). Gewapen met slegs sy hande, sy jagmes en sy verstand, het hy ivoorstropery, Arabiese slawehandelaars, en verlore prehistoriese monsters beveg.
 
 ### Tessa: Die Eerste Vroulike Aksieheldin
-In 'n destyds baie konserwatiewe samelewing was **Tessa** 'n openbaring. As 'n beeldskone, blonde speurder en avonturier wat gereeld in swemklere of 'n bikini verskyn het, het sy bewys dat 'n vrou net so vaardig met die pistool en die vuiste kon wees. Die uitgewers het streng binne die grense van die Sensuurraad gebly – geen eksplisiete inhoud of kru taal nie – maar met delikate redigering was Tessa 'n reusagtige treffer.
+In 'n destyds baie konserwatiewe samelewing was **Tessa** 'n openbaring. As 'n beeldskone, blonde speurder en avonturier wat gereeld in swemklere of 'n bikini verskyn het, het sy bewys dat 'n vrou net so vaardig met die pistool en die vuiste kon wees. Die uitgewers het streng binne die grense van die Sensuurraad gebly - geen eksplisiete inhoud of kru taal nie - maar met delikate redigering was Tessa 'n reusagtige treffer.
 
 ### Dr. Conrad Brand en Saal 10: Mediese Emosie
 Nie alle lesers wou pistole en skietgevegte hê nie. Reekse soos **Dr. Conrad Brand** ("die dokter met die goue hart") en **Saal 10 / Saal 10 Ongevalle** het emosiebelaaide hospitaaldramas en lewenswerklike krisisse uitgebeeld wat veral onder vroulike lesers ongekende gewildheid geniet het.

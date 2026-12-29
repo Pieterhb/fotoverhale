@@ -15,7 +15,7 @@ export default function PromoBanner() {
             GRATIS E-BOEK
           </span>
           <p className="text-white text-xs sm:text-sm md:text-[15px] font-medium leading-snug">
-            🎁 Gratis Aflaai: <strong className="font-bold text-white">“Witch of the Sahara”</strong> – Volledige Vintage Pulp PDF-Roman
+            🎁 Gratis Aflaai: <strong className="font-bold text-white">“Witch of the Sahara”</strong> - Volledige Vintage Pulp PDF-Roman
           </p>
         </div>
 
